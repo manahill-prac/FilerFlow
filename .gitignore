@@ -247,3 +247,5 @@ sample_data/private/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+!frontend/src/lib/
