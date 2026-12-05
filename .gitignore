@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== FilerFlow additions =====
+
+# Node / React frontend
+node_modules/
+frontend/build/
+frontend/dist/
+npm-debug.log*
+
+# Environment files (keep the example file committed)
+.env.*
+!.env.example
+
+# Hardhat / Solidity
+contracts/cache/
+contracts/artifacts/
+contracts/node_modules/
+
+# Real tax documents and test uploads (use fake data only)
+backend/uploads/
+sample_data/private/
+
+# OS junk (you're on Windows)
+Thumbs.db
+desktop.ini
+.DS_Store
